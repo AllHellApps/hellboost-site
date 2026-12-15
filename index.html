@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>hellBoost — turbo para jogos no seu PC</title>
+<meta name="description" content="O hellBoost deixa o seu PC pronto para jogar: limpa, ajusta o Windows, a placa de vídeo e a internet em poucos cliques. Tudo tem backup e pode ser desfeito. Mensal R$ 45 ou vitalício R$ 60.">
+<meta name="theme-color" content="#0a0708">
+<meta property="og:title" content="hellBoost — turbo para jogos no seu PC">
+<meta property="og:description" content="Mais FPS estável, menos travada e ping medido. Windows, placa de vídeo e rede ajustados em poucos cliques.">
+<meta property="og:image" content="https://allhellapps.github.io/hellboost-site/img/capa.png">
+<link rel="icon" href="img/icone.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/base.css?v=1">
+<link rel="stylesheet" href="assets/site.css?v=1">
+</head>
+<body>
+
+<!-- Hellbô (o diabinho da marca) desenhado em SVG: o mesmo desenho anima no topo e no mascote que acompanha a página -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="hbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff2d3f"/><stop offset="1" stop-color="#ff7a2d"/></linearGradient>
+    <linearGradient id="hbf" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#ff4a2d"/><stop offset="1" stop-color="#ffcf4a"/></linearGradient>
+    <symbol id="hellbo" viewBox="180 100 664 770">
+      <path d="M322 160C250 230 245 330 300 404L374 352C332 300 318 230 322 160Z" fill="url(#hbg)"/>
+      <path d="M702 160C774 230 779 330 724 404L650 352C692 300 706 230 702 160Z" fill="url(#hbg)"/>
+      <g class="h-fogo"><path d="M512 120C566 200 594 254 512 334C430 254 458 200 512 120Z" fill="url(#hbf)"/><path d="M512 200C536 250 542 282 512 328C482 282 488 250 512 200Z" fill="#ffe6b8"/></g>
+      <rect x="198" y="540" width="70" height="190" rx="26" fill="#ff5a3a"/>
+      <rect x="756" y="540" width="70" height="190" rx="26" fill="#ff6e30"/>
+      <rect x="256" y="350" width="512" height="494" rx="112" fill="url(#hbg)"/>
+      <rect x="314" y="455" width="396" height="210" rx="70" fill="#111"/>
+      <g class="h-olhos"><g class="h-pupilas">
+        <path d="M370 512L464 540V606H370Z" fill="#ffc23d"/><path d="M560 540L654 512V606H560Z" fill="#ffc23d"/>
+      </g></g>
+      <rect class="h-boca" x="446" y="740" width="132" height="22" rx="11" fill="#3a0c10"/>
+    </symbol>
+  </defs>
+</svg>
+
+<header class="top" id="topo">
+  <a class="brand" href="#inicio" aria-label="hellBoost — início"><svg viewBox="0 0 664 770" aria-hidden="true"><use href="#hellbo"/></svg><span>hell<b>Boost</b></span></a>
+  <nav class="menu" aria-label="Seções">
+    <a href="#como">Como funciona</a><a href="#por-dentro">Por dentro</a><a href="#funcoes">Funções</a><a href="#grupo">Grupo</a><a href="#precos">Preços</a><a href="#duvidas">Dúvidas</a>
+  </nav>
+  <a class="btn sm" href="#precos">Quero o meu</a>
+</header>
+
+<main id="inicio">
+  <!-- ============================================================ HERO -->
+  <section class="hero" data-mascote="Oi! Eu sou o Hellbô. Deixa comigo que eu coloco o seu PC no talo 🔥">
+    <div class="hero-txt">
+      <p class="eyebrow"><span class="dot"></span> Versão 1.5.0 · atualiza sozinho</p>
+      <h1 class="mega">
+        <span class="ln"><span>Seu PC</span></span>
+        <span class="ln"><span><em>no talo</em></span></span>
+        <span class="ln"><span>pra jogar.</span></span>
+      </h1>
+      <p class="lead">O hellBoost analisa o seu computador, limpa o que pesa e ajusta o Windows, a placa de vídeo e a internet
+        para jogo, em poucos cliques. Tudo tem backup: não gostou, volta como estava com um botão.</p>
+      <div class="cta-row">
+        <a class="btn" href="#precos">Quero o hellBoost</a>
+        <a class="btn ghost" href="#como"><span class="play" aria-hidden="true"></span> Ver ele turbinando</a>
+      </div>
+      <ul class="chips">
+        <li>💻 Windows 10 e 11</li><li>🎮 Placas AMD e NVIDIA</li><li>↩️ Tudo pode ser desfeito</li>
+      </ul>
+    </div>
+
+    <div class="hero-stage">
+      <div class="glow" aria-hidden="true"></div>
+      <div class="pc3d" data-tilt>
+        <div class="monitor">
+          <div class="mon-bar"><i></i><i></i><i></i><span>hellBoost · Status</span></div>
+          <div class="mon-tela">
+            <div class="st-card">
+              <div class="st-nivel"><small>STATUS</small><b data-count data-from="41" data-to="73" data-hero>73</b><span>NÍVEL</span></div>
+              <div class="st-info">
+                <p><span>CLASSE</span>Guerreiro Xeon</p>
+                <p><span>TÍTULO</span>Caçador de FPS</p>
+                <div class="st-barras">
+                  <div><span>FOR</span><i style="--v:70%"></i><b>70</b></div>
+                  <div><span>AGI</span><i style="--v:70%"></i><b>70</b></div>
+                  <div><span>VIT</span><i style="--v:51%"></i><b>51</b></div>
+                  <div><span>INT</span><i style="--v:86%"></i><b>86</b></div>
+                  <div><span>PER</span><i style="--v:90%"></i><b>90</b></div>
+                </div>
+              </div>
+            </div>
+            <div class="st-btn">⚡ DISTRIBUIR PONTOS (OTIMIZAR)</div>
+          </div>
+        </div>
+        <div class="mon-pe" aria-hidden="true"></div>
+        <div class="float f1" aria-hidden="true">🎯 Ping 31 ms</div>
+        <div class="float f2" aria-hidden="true">⚡ Placa no máximo</div>
+        <div class="float f3" aria-hidden="true">🧹 Limpeza feita</div>
+        <div class="float f4" aria-hidden="true">🛡️ Backup salvo</div>
+      </div>
+      <svg class="hero-robo" aria-hidden="true" viewBox="0 0 664 770"><use href="#hellbo"/></svg>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="track">
+      <span>MAIS FPS</span><i>✦</i><span>MENOS PING</span><i>✦</i><span>PLACA DE VÍDEO</span><i>✦</i><span>WINDOWS</span><i>✦</i><span>LIMPEZA</span><i>✦</i><span>DRIVERS</span><i>✦</i><span>IA</span><i>✦</i>
+      <span>MAIS FPS</span><i>✦</i><span>MENOS PING</span><i>✦</i><span>PLACA DE VÍDEO</span><i>✦</i><span>WINDOWS</span><i>✦</i><span>LIMPEZA</span><i>✦</i><span>DRIVERS</span><i>✦</i><span>IA</span><i>✦</i>
+    </div>
+  </div>
+
+  <!-- ============================================================ COMO FUNCIONA (demo animada) -->
+  <section id="como" class="sec" data-mascote="Olha eu trabalhando: analiso, limpo, ajusto o Windows, a placa e a internet. E guardo backup de tudo!">
+    <div class="sec-head reveal">
+      <p class="kicker">Do PC lento ao PC pronto</p>
+      <h2 class="big">Veja o hellBoost <em>turbinando</em></h2>
+      <p class="sub">É assim que funciona dentro do programa. Toque numa etapa para ver de perto. Números de exemplo.</p>
+    </div>
+
+    <div class="demo reveal" id="demo">
+      <ol class="demo-steps">
+        <li data-s="0"><b>01</b> Analisar o PC</li>
+        <li data-s="1"><b>02</b> Achar os jogos</li>
+        <li data-s="2"><b>03</b> Limpar</li>
+        <li data-s="3"><b>04</b> Ajustar o Windows</li>
+        <li data-s="4"><b>05</b> Placa de vídeo</li>
+        <li data-s="5"><b>06</b> Rede e ping</li>
+        <li data-s="6"><b>07</b> Pronto</li>
+      </ol>
+
+      <div class="win">
+        <div class="win-bar"><i></i><i></i><i></i><span>hellBoost · turbo para jogos</span>
+          <button class="demo-pause" type="button" aria-label="Pausar a demonstração">❚❚</button></div>
+        <div class="win-body">
+          <div class="scr" data-s="0">
+            <p class="scr-lbl">Lendo as peças do seu PC</p>
+            <div class="big-pct"><span data-count data-from="0" data-to="100">0</span>%</div>
+            <div class="bar"><i class="fill"></i></div>
+            <div class="pecas"><span>🧠 Processador</span><span>🎮 Placa de vídeo</span><span>💾 Memória</span><span>🖥️ Monitor</span><span>📀 Disco</span></div>
+          </div>
+          <div class="scr" data-s="1">
+            <p class="scr-lbl">Jogos achados na Steam, na Epic e no PC</p>
+            <div class="jogos">
+              <div class="jg a"><span class="nota">B</span><b>PUBG</b><small>Ajuste automático</small></div>
+              <div class="jg b"><span class="nota s">S</span><b>Rocket League</b><small>Dicas de desempenho</small></div>
+              <div class="jg c"><span class="nota">B</span><b>Counter-Strike 2</b><small>Ajuste automático</small></div>
+              <div class="jg d"><span class="nota q">?</span><b>Roblox</b><small>Dicas de desempenho</small></div>
+            </div>
+          </div>
+          <div class="scr" data-s="2">
+            <p class="scr-lbl">Arquivos que os programas recriam sozinhos</p>
+            <ul class="limpa">
+              <li><span>Temporários do Windows</span><b>1,8 GB</b></li>
+              <li><span>Cache dos navegadores</span><b>940 MB</b></li>
+              <li><span>Cache de shaders</span><b>620 MB</b></li>
+              <li><span>Restos do Windows Update</span><b>870 MB</b></li>
+            </ul>
+            <div class="verdict">🧹 <b><span data-count data-from="0" data-to="4.2" data-dec="1">0</span> GB</b> liberados · nada apagado sem você confirmar</div>
+          </div>
+          <div class="scr" data-s="3">
+            <p class="scr-lbl">Windows para jogos · tudo com backup</p>
+            <ul class="liga">
+              <li><i class="sw"></i><span>Plano de energia: alto desempenho</span></li>
+              <li><i class="sw"></i><span>Modo de Jogo do Windows</span></li>
+              <li><i class="sw"></i><span>Gravação em segundo plano desligada</span></li>
+              <li><i class="sw"></i><span>Efeitos de transparência desligados</span></li>
+              <li><i class="sw"></i><span>Programas que abrem sozinhos revisados</span></li>
+            </ul>
+          </div>
+          <div class="scr" data-s="4">
+            <p class="scr-lbl">Placa de vídeo · 1 clique</p>
+            <div class="gpu">
+              <div class="gauge"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="50"/><circle class="arc" cx="60" cy="60" r="50" style="--p:.48"/></svg><b>48<small>°C</small></b><span>Temperatura</span></div>
+              <div class="gauge"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="50"/><circle class="arc" cx="60" cy="60" r="50" style="--p:.97"/></svg><b>97<small>%</small></b><span>Uso no jogo</span></div>
+              <div class="gpu-modos"><span class="on">⚡ Desempenho máximo</span><span>Equilibrado</span><span>↩ Voltar como estava</span></div>
+            </div>
+            <ul class="check">
+              <li><span>Anti-Lag (menos atraso)</span><b>Ligado</b></li>
+              <li><span>V-Sync</span><b>Sempre desligado</b></li>
+            </ul>
+          </div>
+          <div class="scr" data-s="5">
+            <p class="scr-lbl">Conexão para jogos</p>
+            <div class="rede">
+              <div><small>PING · SÃO PAULO</small><b><span data-count data-from="80" data-to="31">31</span><i>ms</i></b></div>
+              <div><small>OSCILAÇÃO</small><b><span data-count data-from="25" data-to="5">5</span><i>ms</i></b></div>
+              <div><small>PERDA</small><b>0<i>%</i></b></div>
+            </div>
+            <div class="sinal"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <p class="mono">DNS mais rápido · envio imediato · limite de rede desligado</p>
+          </div>
+          <div class="scr" data-s="6">
+            <div class="pronto">
+              <svg class="pronto-hb" viewBox="0 0 664 770" aria-hidden="true"><use href="#hellbo"/></svg>
+              <div>
+                <p class="scr-lbl">Status do seu PC</p>
+                <div class="nivel-up"><span>NÍVEL</span><b data-count data-from="58" data-to="73">73</b><em>+15</em></div>
+                <p class="pronto-txt">PC pronto pra jogar. Quer desfazer? É um botão.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="win-timer"><i></i></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================ POR DENTRO (galeria horizontal) -->
+  <section id="por-dentro" class="sec" data-mascote="Essas são telas de verdade do hellBoost, tiradas de um PC real.">
+    <div class="sec-head reveal">
+      <p class="kicker">Telas de verdade</p>
+      <h2 class="big">O hellBoost <em>por dentro</em></h2>
+      <p class="sub">Arraste para o lado. Prints do programa rodando num PC de verdade (Xeon + RX 5500 XT).</p>
+    </div>
+    <div class="hscroll" id="hscroll">
+      <div class="htrack">
+        <figure class="shot"><img src="img/app/status.png" width="1264" height="474" loading="lazy" alt="Tela Status: nível do PC, classe, título e atributos"><figcaption><b>🏠 Status</b>O seu PC vira um personagem: nível, classe e o que dá para melhorar.</figcaption></figure>
+        <figure class="shot"><img src="img/app/jogos.png" width="1264" height="781" loading="lazy" alt="Tela Jogos com PUBG, Rocket League, Counter-Strike 2 e Roblox"><figcaption><b>🎮 Jogos</b>Acha os seus jogos, mostra horas jogadas e FPS médio.</figcaption></figure>
+        <figure class="shot"><img src="img/app/placa.png" width="1264" height="781" loading="lazy" alt="Tela Placa de vídeo com temperatura, uso e modo simples"><figcaption><b>🖥️ Placa de vídeo</b>Temperatura ao vivo e modo desempenho em 1 clique.</figcaption></figure>
+        <figure class="shot"><img src="img/app/rede.png" width="1264" height="781" loading="lazy" alt="Tela Rede e ping com ping, oscilação e perda de pacotes"><figcaption><b>🌐 Rede e ping</b>Ping, oscilação e perda até os servidores dos jogos.</figcaption></figure>
+        <figure class="shot"><img src="img/app/windows.png" width="1264" height="414" loading="lazy" alt="Tela Windows para jogos com os ajustes"><figcaption><b>🪟 Windows</b>Energia, Modo de Jogo e o que rouba FPS, com backup.</figcaption></figure>
+        <figure class="shot"><img src="img/app/pubg.png" width="1264" height="439" loading="lazy" alt="Tela do PUBG com as peças do PC e a IA"><figcaption><b>🤖 IA por jogo</b>Recomenda a configuração do jogo para as suas peças.</figcaption></figure>
+        <figure class="shot abert"><img src="img/app/abertura.png" width="620" height="380" loading="lazy" alt="Tela de abertura do hellBoost"><figcaption><b>🔥 Abertura</b>Confere licença, hardware, Windows e jogos ao abrir.</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================ FUNÇÕES -->
+  <section id="funcoes" class="sec" data-mascote="Tudo isso num programa só. E tudo que eu mudo eu sei desfazer!">
+    <div class="sec-head reveal">
+      <p class="kicker">Tudo que vem dentro</p>
+      <h2 class="big">Um programa. <em>Tudo pro jogo.</em></h2>
+      <p class="sub">As abas do hellBoost e o que cada uma faz.</p>
+    </div>
+    <div class="fgrid">
+      <div class="fcard reveal"><span class="e">🏠</span><b>Status do PC</b><p>Nota de 0 a 100, classe e título do seu PC, com dicas feitas para as suas peças.</p></div>
+      <div class="fcard reveal"><span class="e">🎮</span><b>Jogos</b><p>Acha os jogos da Steam, Epic e do PC, com horas jogadas, FPS médio e otimização por jogo.</p></div>
+      <div class="fcard reveal"><span class="e">🤖</span><b>IA por jogo</b><p>Pesquisa e recomenda a melhor configuração do jogo para o seu processador, placa e monitor.</p></div>
+      <div class="fcard reveal"><span class="e">🖥️</span><b>Placa de vídeo</b><p>Temperatura, uso e clock ao vivo. Desempenho máximo ou Equilibrado em 1 clique (AMD e NVIDIA).</p></div>
+      <div class="fcard reveal"><span class="e">🌐</span><b>Rede e ping</b><p>Mede ping, oscilação e perda, acha o DNS mais rápido e fecha o que gasta a sua internet.</p></div>
+      <div class="fcard reveal"><span class="e">🪟</span><b>Windows para jogos</b><p>Plano de energia, Modo de Jogo, gravação em segundo plano e programas que abrem sozinhos.</p></div>
+      <div class="fcard reveal"><span class="e">🧹</span><b>Limpeza</b><p>Temporários e caches que os programas recriam sozinhos. Nada é apagado sem você confirmar.</p></div>
+      <div class="fcard reveal"><span class="e">⬇️</span><b>Drivers</b><p>Mostra driver antigo ou faltando e abre o site oficial do fabricante. Nada é baixado escondido.</p></div>
+      <div class="fcard reveal"><span class="e">🔄</span><b>Atualiza sozinho</b><p>Correções e novidades chegam pelo próprio programa, assinadas digitalmente.</p></div>
+    </div>
+  </section>
+
+  <!-- ============================================================ SEGURANÇA -->
+  <section class="sec" data-mascote="Pode confiar: eu guardo backup antes de mexer e não encosto no seu jogo.">
+    <div class="sec-head reveal center">
+      <p class="kicker">Sem medo de estragar</p>
+      <h2 class="big">Mexe no PC. <em>Não no seu jogo.</em></h2>
+    </div>
+    <div class="seguro">
+      <div class="sg reveal"><span>↩️</span><b>Tudo tem desfazer</b><p>Antes de mudar qualquer coisa, o hellBoost salva como estava. Um botão e volta tudo.</p></div>
+      <div class="sg reveal"><span>🎯</span><b>Não injeta nada no jogo</b><p>Ele não mexe na memória do jogo. Só ajusta o Windows, a placa, a rede e as configurações gráficas.</p></div>
+      <div class="sg reveal"><span>🔒</span><b>Seus dados ficam no PC</b><p>Só as peças do computador são usadas para a licença. Nada de arquivos pessoais.</p></div>
+      <div class="sg reveal"><span>✋</span><b>Você confirma tudo</b><p>Nada é apagado, baixado ou aplicado sem você ver a lista e confirmar.</p></div>
+    </div>
+  </section>
+
+  <!-- ============================================================ GRUPO DO WHATSAPP -->
+  <section id="grupo" class="sec" data-mascote="Entra no grupo! Lá tem dica de FPS, novidade antes de todo mundo e gente tirando dúvida.">
+    <div class="grupo reveal">
+      <div class="grupo-txt">
+        <p class="kicker green">Grupo grátis no WhatsApp</p>
+        <h2 class="big">Entra no <em class="verde">grupo do hellBoost</em></h2>
+        <p>Dicas para ganhar FPS, novidades de cada versão antes de todo mundo e tira-dúvidas com quem já usa.
+          <b>É grátis e dá para entrar antes de comprar.</b></p>
+        <ul class="grupo-lista">
+          <li>🔥 Dicas de configuração por jogo</li>
+          <li>🆕 Novidades de cada versão primeiro</li>
+          <li>🙋 Tira-dúvidas antes e depois de comprar</li>
+        </ul>
+        <a class="btn wa big-wa" href="https://chat.whatsapp.com/LvMHoTbJkeG3aXCEqyp4gB" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.7 11.7 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2l-.5-.3Z"/></svg>
+          Entrar no grupo grátis</a>
+      </div>
+      <div class="chat" aria-hidden="true">
+        <div class="chat-top"><svg viewBox="0 0 664 770"><use href="#hellbo"/></svg><div><b>HELLBOOST ❄️🚀</b><small>grupo · dicas e novidades</small></div></div>
+        <div class="msg m1"><small>Hellbô</small>🆕 Saiu a versão 1.5.0: placa de vídeo no máximo em 1 clique!</div>
+        <div class="msg m2 eu">Apliquei aqui, o PUBG ficou bem mais liso 🔥</div>
+        <div class="msg m3"><small>Hellbô</small>Dica: deixa o V-Sync desligado e limita o FPS no jogo 😉</div>
+        <div class="msg m4 eu">Funciona em notebook?</div>
+        <div class="msg m5"><small>Hellbô</small>Funciona! Windows 10 ou 11 e pronto ✅</div>
+        <div class="digitando"><i></i><i></i><i></i></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================ PREÇOS -->
+  <section id="precos" class="sec" data-mascote="Escolhe o seu! Clica no plano e me chama no direct do Instagram 📩">
+    <div class="sec-head reveal center">
+      <p class="kicker">Preços</p>
+      <h2 class="big">Escolha <em>o seu turbo</em></h2>
+      <p class="sub">Licença para 1 PC. Pagamento no Pix. Chama no direct do <b>@hellboostpc</b> que a gente ativa na hora.</p>
+    </div>
+    <div class="plans pc">
+      <article class="plan" data-tilt>
+        <p class="pl-tag">Para quem quer tudo sempre</p>
+        <h3>Mensal</h3>
+        <div class="pl-price"><b>R$ 45</b><span>por mês</span></div>
+        <p class="pl-desc">Todas as funções e <b>todas as novidades</b>, enquanto a assinatura estiver em dia.</p>
+        <ul>
+          <li>Todas as abas: Status, Jogos, Placa, Rede, Windows, Limpeza e Drivers</li>
+          <li>IA que recomenda a configuração de cada jogo</li>
+          <li>Todas as novidades e correções, sempre</li>
+          <li>Aviso 5 dias antes de vencer</li>
+          <li>Grupo do WhatsApp com dicas</li>
+        </ul>
+        <a class="btn block ghost" data-plano="Mensal" href="#precos">Quero o Mensal</a>
+        <p class="pl-trust">Pix · Licença para 1 PC · Windows 10 ou 11 (64 bits)</p>
+      </article>
+      <article class="plan hot" data-tilt>
+        <span class="ribbon">Mais escolhido</span>
+        <p class="pl-tag">Pague uma vez, use para sempre</p>
+        <h3>Vitalício</h3>
+        <div class="pl-price"><b>R$ 60</b><span>pagamento único</span></div>
+        <p class="pl-desc">O hellBoost <b>para sempre</b> no seu PC, sem mensalidade.</p>
+        <ul>
+          <li>Todas as funções da versão que você comprar</li>
+          <li><b>Correções para sempre</b></li>
+          <li>Novidades incluídas por 3 meses</li>
+          <li>Atualiza sozinho pelo programa</li>
+          <li>Grupo do WhatsApp com dicas</li>
+        </ul>
+        <a class="btn block" data-plano="Vitalício" href="#precos">Quero o Vitalício</a>
+        <p class="pl-trust">Pix · Licença para 1 PC · Windows 10 ou 11 (64 bits)</p>
+      </article>
+    </div>
+    <div class="voice-note reveal">
+      <b>📩 Como comprar:</b> clique no plano e o direct do <b>@hellboostpc</b> abre no Instagram. A mensagem já fica copiada: é só colar e enviar. Pague no Pix e receba o programa e a ativação na hora.
+    </div>
+  </section>
+
+  <!-- ============================================================ DÚVIDAS -->
+  <section id="duvidas" class="sec narrow" data-mascote="Ficou dúvida? Aqui tem as mais comuns. O resto a gente responde no grupo.">
+    <div class="sec-head reveal">
+      <p class="kicker">Dúvidas</p>
+      <h2 class="big">Perguntas <em>comuns</em></h2>
+    </div>
+    <details class="reveal"><summary>Funciona no meu PC?</summary><p>Funciona em Windows 10 e 11 de 64 bits, em PC de mesa e notebook. Na aba Placa, os ajustes de 1 clique são para placas AMD e NVIDIA.</p></details>
+    <details class="reveal"><summary>Quanto de FPS eu vou ganhar?</summary><p>Depende do seu PC e do jogo. O hellBoost tira o que atrapalha (programas abertos, energia economizando, configurações erradas da placa e da rede) para o jogo usar o máximo que o seu PC consegue. Não prometemos um número exato.</p></details>
+    <details class="reveal"><summary>Posso tomar ban?</summary><p>O hellBoost não injeta nada no jogo nem mexe na memória dele. Ele ajusta o Windows, a placa de vídeo, a rede e o arquivo de configurações gráficas, o mesmo que você mudaria no menu do jogo.</p></details>
+    <details class="reveal"><summary>E se eu não gostar de algum ajuste?</summary><p>Cada aba tem o botão de desfazer. Antes de mudar qualquer coisa, o hellBoost salva como estava.</p></details>
+    <details class="reveal"><summary>Tem vírus? O antivírus vai reclamar?</summary><p>Não tem vírus. O programa é assinado e atualiza só pelo nosso servidor. Por mexer em configurações do Windows, algum antivírus pode perguntar na primeira vez; é só permitir.</p></details>
+    <details class="reveal"><summary>Como eu recebo depois de pagar?</summary><p>Pelo direct do Instagram (@hellboostpc): você recebe o programa e o código de ativação. Abre, cola o código e pronto.</p></details>
+    <details class="reveal"><summary>Posso usar em mais de um PC?</summary><p>A licença é para 1 PC. Trocou de computador? Chama no direct do @hellboostpc.</p></details>
+    <details class="reveal"><summary>Qual a diferença do Mensal para o Vitalício?</summary><p>No Mensal você recebe todas as novidades enquanto paga. No Vitalício você paga uma vez, recebe correções para sempre e as novidades dos primeiros 3 meses.</p></details>
+  </section>
+
+  <!-- ============================================================ CHAMADA FINAL -->
+  <section class="sec" data-mascote="Bora? Me chama no direct que eu já deixo o seu PC no talo!">
+    <div class="final reveal">
+      <svg class="final-hb" viewBox="0 0 664 770" aria-hidden="true"><use href="#hellbo"/></svg>
+      <h2 class="big">Bora deixar o seu PC <em>no talo?</em></h2>
+      <div class="cta-row center">
+        <a class="btn" data-plano="" href="#precos">Comprar pelo Instagram</a>
+        <a class="btn ghost" href="https://chat.whatsapp.com/LvMHoTbJkeG3aXCEqyp4gB" target="_blank" rel="noopener">Entrar no grupo grátis</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot-big" aria-hidden="true">HELLBOOST</div>
+  <p><img src="img/icone.png" alt="" width="24" height="24"> hellBoost · criado por Julio Nunes Dev ·
+    <a href="https://instagram.com/hellboostpc" target="_blank" rel="noopener">@hellboostpc</a> · criador <a href="https://instagram.com/julionunesyt" target="_blank" rel="noopener">@julionunesyt</a></p>
+</footer>
+
+<!-- mascote que acompanha a página: pula e comenta cada seção -->
+<div class="mascote" id="mascote">
+  <div class="balao" id="balao" aria-live="polite">Oi! Eu sou o Hellbô 🔥</div>
+  <button class="robo-btn" id="roboBtn" type="button" aria-label="Mostrar ou esconder o balão do mascote">
+    <svg viewBox="0 0 664 770"><use href="#hellbo"/></svg>
+  </button>
+</div>
+
+<a class="ig-float" data-plano="" href="#precos" aria-label="Comprar pelo direct do Instagram @hellboostpc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+  // Instagram de vendas: trocar o perfil = mudar só aqui.
+  window.HB_INSTA = "hellboostpc";
+</script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js" integrity="sha384-eD5ubmuCcvTdCADWuSchJYE7wcj2nzNr0itbrh6w/KJyBiltSZ8w3VFRBSWu5YQ8" crossorigin="anonymous" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js" integrity="sha384-pEQB1h4Zmn9xhS6jotzltHSIQq6N0Oh3BXkCNOH5LKI81R2NRbb9efarAJYw9gTY" crossorigin="anonymous" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js" integrity="sha384-TgZ1GoXcDnrw/czNfaiSZSFV1zgIRv8aQOevBA8ppS4SkNONmzYfjARpXsDfdnUE" crossorigin="anonymous" defer></script>
+<script src="assets/site.js?v=1" defer></script>
+</body>
+</html>
